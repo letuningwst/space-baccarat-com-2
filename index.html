@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+    <title>偶然与秩序的阅读笔记 — 关于百家乐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9f8f6;
+            color: #2b2b2b;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+            line-height: 1.8;
+            padding: 2.4rem 1.2rem;
+        }
+
+        .page {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 1.6rem 0 3rem;
+        }
+
+        /* 开头叙事短句 */
+        .opening-line {
+            font-size: 1.3rem;
+            letter-spacing: 0.02em;
+            color: #6e6259;
+            border-left: 3px solid #c8b39b;
+            padding-left: 1.2rem;
+            margin-bottom: 2.6rem;
+            font-weight: 350;
+        }
+
+        /* 承接段落 */
+        .bridge {
+            font-size: 1rem;
+            color: #3d3a37;
+            margin-bottom: 2rem;
+        }
+
+        .bridge a {
+            color: #7f6b5c;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #d6c9bd;
+            transition: text-decoration-color 0.2s ease;
+        }
+
+        .bridge a:hover {
+            text-decoration-color: #7f6b5c;
+        }
+
+        /* 特点列表 —— 更像是阅读摘要卡片 */
+        .features {
+            margin: 2.4rem 0 2.2rem;
+        }
+
+        .feature-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 1.2rem 1.6rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02), 0 1px 4px rgba(60, 50, 40, 0.04);
+            transition: box-shadow 0.15s ease, transform 0.1s ease;
+        }
+
+        .feature-card:hover {
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03), 0 2px 8px rgba(60, 50, 40, 0.06);
+            transform: translateY(-1px);
+        }
+
+        .feature-title {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #4f463f;
+            letter-spacing: 0.01em;
+            margin-bottom: 0.35rem;
+        }
+
+        .feature-desc {
+            font-size: 0.92rem;
+            color: #59534d;
+            line-height: 1.65;
+        }
+
+        /* 温和的延伸阅读段落 */
+        .gentle-extend {
+            background: #f2efe9;
+            border-radius: 24px;
+            padding: 1.6rem 1.8rem;
+            margin: 2rem 0 2.4rem;
+            font-size: 0.96rem;
+            color: #3e3a35;
+        }
+
+        .gentle-extend strong {
+            font-weight: 500;
+            color: #655b53;
+        }
+
+        .gentle-extend a {
+            color: #7f6b5c;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #d0c2b4;
+        }
+
+        .gentle-extend a:hover {
+            text-decoration-color: #7f6b5c;
+        }
+
+        /* 结尾部分 */
+        .closing {
+            border-top: 1px solid #e3dcd4;
+            padding-top: 1.8rem;
+            margin-top: 2rem;
+            font-size: 0.93rem;
+            color: #5f5851;
+        }
+
+        .closing p {
+            margin-bottom: 0.8rem;
+        }
+
+        .closing a {
+            color: #7f6b5c;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #cfc3b8;
+        }
+
+        .closing a:hover {
+            text-decoration-color: #7f6b5c;
+        }
+
+        /* 小字与分隔 */
+        .small-note {
+            font-size: 0.85rem;
+            color: #8b8179;
+            margin-top: 2.2rem;
+            text-align: center;
+            letter-spacing: 0.3px;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #ded7cf, transparent);
+            margin: 2rem 0 1.2rem;
+        }
+
+        /* 响应式 */
+        @media (max-width: 480px) {
+            body {
+                padding: 1.6rem 0.9rem;
+            }
+
+            .opening-line {
+                font-size: 1.1rem;
+                padding-left: 1rem;
+            }
+
+            .feature-card {
+                padding: 1rem 1.2rem;
+            }
+
+            .gentle-extend {
+                padding: 1.2rem 1.2rem;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .opening-line {
+                font-size: 1.5rem;
+                padding-left: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- 开场短句：一种安静的叙述感 -->
+    <div class="opening-line">
+        有时候，一个词会反复出现在日常浏览的角落里，<br>直到你停下来，多看了它一眼。
+    </div>
+
+    <!-- 承接段落：从查询与对照出发 -->
+    <div class="bridge">
+        <p>
+            这个词是「<a href="https://space-baccarat.com">百家乐</a>」。最初可能是无意中在新闻、社交动态或朋友聊天里瞥见，后来发现它背后牵涉着概率、策略、历史与地域文化。许多人从一条简单的查询开始，随后想要更系统地了解：它有哪些常见的规则变体？不同地区的称呼与玩法有什么差异？哪些参考材料更可靠？这份页面就是为这样温和的梳理而写。
+        </p>
+    </div>
+
+    <!-- 特点列表：以阅读笔记形式呈现 -->
+    <div class="features">
+        <div class="feature-card">
+            <div class="feature-title">01 · 规则对照</div>
+            <div class="feature-desc">
+                不论是标准赌场版本，还是线上简化规则，核心的比点逻辑与补牌机制都有清晰的脉络。理解不同规则之间的细微差异，能帮助你在查阅资料时更快定位。
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-title">02 · 历史与传播</div>
+            <div class="feature-desc">
+                从欧洲贵族游戏到亚洲大众娱乐，百家乐的演变路径本身就是文化融合的缩影。了解这些背景，会让每一次阅读都多一层时间纵深。
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-title">03 · 术语延伸</div>
+            <div class="feature-desc">
+                “庄、闲、和、对子、自然牌……” 这些词汇在不同语境下含义稳定。把它们当作一套小型的专业词表来熟悉，后续阅读会流畅很多。
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-title">04 · 参考与辨析</div>
+            <div class="feature-desc">
+                网上信息混杂，学会交叉对照规则说明、赔率表以及权威游戏指南，是培养独立判断力的有效习惯。
+            </div>
+        </div>
+    </div>
+
+    <!-- 温和延伸阅读：更像朋友间的提示 -->
+    <div class="gentle-extend">
+        <strong>延伸阅读建议</strong><br>
+        如果你对上述任何一个方向有兴趣，可以试着在 <a href="https://space-baccarat.com">百家乐</a> 页面里先浏览规则综述，再对照你之前看到的某些说法——很多疑惑往往在横向比较中自然消散。同时，保持轻松的心态，把阅读当作一次知识散步，而非任务。
+    </div>
+
+    <!-- 结尾：温和收束 -->
+    <div class="closing">
+        <p>
+            说到底，一个游戏或一种知识能留在日常里，往往因为它既提供了秩序感，又保留了偶然的趣味。无论你是因为好奇、写作、研究还是单纯的消遣而开始了解，都值得为自己留出一段不赶时间的阅读。
+        </p>
+        <p>
+            如果你希望继续深入，<a href="https://space-baccarat.com">百家乐</a> 这个站点收录了相对系统的资料、常见问题与不同视角的笔记，可以作为你日常查询与对照的起点之一。
+        </p>
+    </div>
+
+    <hr>
+
+    <div class="small-note">
+        ∘ 以记录与理解为初衷 · 不构成任何建议 ∘
+    </div>
+
+</div>
+</body>
+</html>

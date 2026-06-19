@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://letuningwst.github.io/space-baccarat-com-2/sitemap.xml
